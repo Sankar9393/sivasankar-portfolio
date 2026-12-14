@@ -34,12 +34,12 @@
                 <h1>Hi, I am <span>Sivasankar M</span> <br>I build responsive & functional web applications.</h1>
                 <div class="buttons">
                     <a href="#contact" class="btn primary">Let’s work together</a>
-                    <a href="assets/Sivasankar_M_Resume.pdf" class="btn outline cv-link" target="_blank" rel="noopener">Download CV</a>
+                    <a href="Sivasankar_M_Resume.pdf" class="btn outline cv-link" target="_blank" rel="noopener">Download CV</a>
                 </div>
             </div>
             <div class="hero-right">
                 <div class="bg-skew"></div>
-                <img src="assets/photo-hero.jpg" alt="Sivasankar M" />
+                <img src="photo-hero.jpg" alt="Sivasankar M" />
             </div>
         </section>
     </div>
@@ -50,7 +50,7 @@
         <div class="container">
             <div class="about-grid">
                 <div class="about-img">
-                    <img src="assets/photo-about.jpg" alt="Sivasankar M profile photo" />
+                    <img src="photo-about.jpg" alt="Sivasankar M profile photo" />
                 </div>
                 <div class="about-content">
                     <h5 class="section-subtitle">MY INTRODUCTION</h5>
@@ -86,22 +86,22 @@
             <div class="skills-track">
                 <!-- Skills listed twice for a seamless loop -->
                 <div class="skill-card">
-                    <img src="./assets/html.png" class="skill-icon" alt="HTML5" />
+                    <img src="./html.png" class="skill-icon" alt="HTML5" />
                     <h4>HTML5</h4>
                     <div class="level-label">Web</div>
                 </div>
                 <div class="skill-card">
-                    <img src="./assets/css.png" class="skill-icon" alt="CSS3" />
+                    <img src="./css.png" class="skill-icon" alt="CSS3" />
                     <h4>CSS3</h4>
                     <div class="level-label">Web</div>
                 </div>
                 <div class="skill-card">
-                    <img src="./assets/javascript.png" class="skill-icon" alt="JavaScript" />
+                    <img src="./javascript.png" class="skill-icon" alt="JavaScript" />
                     <h4>JavaScript</h4>
                     <div class="level-label">Web</div>
                 </div>
                 <div class="skill-card">
-                    <img src="./assets/bootstrap.png" class="skill-icon" alt="Bootstrap" />
+                    <img src="./bootstrap.png" class="skill-icon" alt="Bootstrap" />
                     <h4>Bootstrap</h4>
                     <div class="level-label">Web</div>
                 </div>
@@ -131,27 +131,27 @@
                     <div class="level-label">Tools</div>
                 </div>
                 <div class="skill-card">
-                    <img src="./assets/github.png" class="skill-icon" alt="Git" />
+                    <img src="./github.png" class="skill-icon" alt="Git" />
                     <h4>Git</h4>
                     <div class="level-label">Tools</div>
                 </div>
                 <div class="skill-card">
-                    <img src="./assets/html.png" class="skill-icon" alt="HTML5" />
+                    <img src="./html.png" class="skill-icon" alt="HTML5" />
                     <h4>HTML5</h4>
                     <div class="level-label">Web</div>
                 </div>
                 <div class="skill-card">
-                    <img src="./assets/css.png" class="skill-icon" alt="CSS3" />
+                    <img src="./css.png" class="skill-icon" alt="CSS3" />
                     <h4>CSS3</h4>
                     <div class="level-label">Web</div>
                 </div>
                 <div class="skill-card">
-                    <img src="./assets/javascript.png" class="skill-icon" alt="JavaScript" />
+                    <img src="./javascript.png" class="skill-icon" alt="JavaScript" />
                     <h4>JavaScript</h4>
                     <div class="level-label">Web</div>
                 </div>
                 <div class="skill-card">
-                    <img src="./assets/bootstrap.png" class="skill-icon" alt="Bootstrap" />
+                    <img src="./bootstrap.png" class="skill-icon" alt="Bootstrap" />
                     <h4>Bootstrap</h4>
                     <div class="level-label">Web</div>
                 </div>
@@ -181,7 +181,7 @@
                     <div class="level-label">Tools</div>
                 </div>
                 <div class="skill-card">
-                    <img src="./assets/github.png" class="skill-icon" alt="Git" />
+                    <img src="./github.png" class="skill-icon" alt="Git" />
                     <h4>Git</h4>
                     <div class="level-label">Tools</div>
                 </div>
@@ -282,7 +282,7 @@
                 <div class="contact-row">
                     <span class="contact-label">Resume</span>
                     <span class="contact-value">Sivasankar M, one-page PDF</span>
-                    <a class="btn primary cv-link" href="assets/Sivasankar_M_Resume.pdf" target="_blank" rel="noopener">Download</a>
+                    <a class="btn primary cv-link" href="Sivasankar_M_Resume.pdf" target="_blank" rel="noopener">Download</a>
                 </div>
                 <div class="contact-row">
                     <span class="contact-label">Email</span>
@@ -335,11 +335,11 @@
     a.addEventListener('click', function (e) {
       if (!dl) return;
       e.preventDefault();
-      fetch('assets/Sivasankar_M_Resume.pdf').then(function (r) { return r.blob(); }).then(function (b) {
+      fetch('Sivasankar_M_Resume.pdf').then(function (r) { return r.blob(); }).then(function (b) {
         return dl.save({ filename: 'Sivasankar_M_Resume.pdf', data: b });
       }).catch(function (err) {
         if (err && err.code === 'declined') return;
-        var w = document.createElement('a'); w.href = 'assets/Sivasankar_M_Resume.pdf'; w.target = '_blank'; w.rel = 'noopener'; w.click();
+        var w = document.createElement('a'); w.href = 'Sivasankar_M_Resume.pdf'; w.target = '_blank'; w.rel = 'noopener'; w.click();
       });
     });
   });
